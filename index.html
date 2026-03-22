@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Cattle Monitoring</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header>
+<h1>🐄 Smart Wearable Collar Dashboard</h1>
+<h3>Cattle ID: FXEC001 | Owner: GOMATHI</h3>
+</header>
+
+<div class="cow-section">
+<img id="cowImage" src="https://cdn-icons-png.flaticon.com/512/1998/1998610.png">
+<p id="cowStatus">Loading...</p>
+</div>
+
+<div class="dashboard">
+
+<div class="card">
+<h3>🌡 Temperature</h3>
+<canvas id="tempGauge"></canvas>
+<p id="tempValue"></p>
+</div>
+
+<div class="card">
+<h3>❤️ Heart Rate</h3>
+<canvas id="hrGauge"></canvas>
+<p id="hrValue"></p>
+</div>
+
+<div class="card">
+<h3>💨 Gas</h3>
+<canvas id="gasGauge"></canvas>
+<p id="gasValue"></p>
+</div>
+
+<div class="card">
+<h3>🏃 Activity</h3>
+<canvas id="actGauge"></canvas>
+<p id="actValue"></p>
+</div>
+
+</div>
+
+<div class="analytics">
+
+<div class="card">
+<h3>📊 Estrus %</h3>
+<canvas id="estrusGauge"></canvas>
+<p id="estrusValue"></p>
+</div>
+
+<div class="card">
+<h3>💚 Health %</h3>
+<canvas id="healthGauge"></canvas>
+<p id="healthValue"></p>
+</div>
+
+</div>
+
+<div class="graph-container">
+<h2>Temperature Trend</h2>
+<canvas id="tempChart"></canvas>
+</div>
+
+<div class="graph-container">
+<h2>Health History</h2>
+<canvas id="healthChart"></canvas>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
